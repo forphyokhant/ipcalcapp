@@ -1,0 +1,11 @@
+name: IPCalculatoriOS
+options:
+  bundleIdPrefix: com.forphyokhant
+settings:
+  IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+targets:
+  IPCalculatoriOS:
+    type: application
+    platform: iOS
+    sources:
+      - path: IPCalculatoriOSApp.swift
