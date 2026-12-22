@@ -3,6 +3,8 @@ options:
   bundleIdPrefix: com.forphyokhant
 settings:
   IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+  GENERATE_INFOPLIST_FILE: YES
+  CODE_SIGNING_ALLOWED: NO
 targets:
   IPCalculatoriOS:
     type: application
